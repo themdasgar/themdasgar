@@ -1,4 +1,4 @@
-# Hi, I'm Md Asgar 👋
+# I'm Md Asgar 👋
 
 🎓 BCA (Data Science & AI) student
 🌱 Curious about AI/ML
