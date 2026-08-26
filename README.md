@@ -1,13 +1,13 @@
 <h1 data-importer="text" align="left">Hey 👋 What's up?</h1>
-###
+
 <p data-importer="text" align="left">I,m Md Asgar Ansari and I'm a BCA (Data Science & Ai ) Student from Bihar, India.</p>
-###
+
 <h2 data-importer="text" align="left">About me</h2>
-###
+
 <p data-importer="text" align="left">✨Learning BCA ( Data Science and  Artificial Intelligence ) with Python.<br>📚 Data Science, Machine Learning, Statistics and power BI.<br>🎯 Goals:-Build real-world Data Science & Ai Projects and start my career in the DS/Ai field.<br>🎲 Fun fact:- I enjoy turning data into meaningful insights and learning something new every day.</p>
-###
+
 <h2 data-importer="text" align="left">My Tech Stack</h2>
-###
+
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
